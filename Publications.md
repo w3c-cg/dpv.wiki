@@ -1,4 +1,4 @@
-Lis of publications that contributed to the main DPV specification and its extensions:
+List of publications that contributed to the main DPV specification and its extensions:
 
 * [Data Privacy Vocabulary (DPV) -- Version 2 (2024)](https://arxiv.org/abs/2404.13426)
 * [Semantics for Implementing Data Reuse and Altruism under EU's Data Governance Act (2023)](https://doi.org/10.3233/SSW230015)
