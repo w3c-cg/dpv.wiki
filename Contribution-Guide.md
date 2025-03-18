@@ -8,7 +8,7 @@ The DPVCG is the primary forum for contributions and participations regarding th
 
 To suggest a new term, we request following information:
 
-> Please ensure the terms follow the [style guides](./documentation-generator/style-guide.md)
+> Please ensure the terms follow the [style guides](./code/style-guide.md)
 
 * _term_ 
 * _description of the term_
@@ -31,13 +31,13 @@ Fixes, corrections to the terms are considered as issues and can be submitted si
 > 
 > (2) DO NOT make changes over the `master` branch - use the `dev` branch to make changes or raise PRs
 
-The development and maintainence of DPV takes place primarily through shared spreadsheets (see [code/vocab_csv](https://github.com/w3c/dpv/tree/master/code/vocab_csv) folder). The terms and their annotated metadata are declared in the spreadsheet, and used as input to generate the RDF files and HTML documentation through the [code](https://github.com/w3c/dpv/tree/master/code) tooling. The `code` tool is a collection of Python scripts to assist in the automation of downloading the spreadsheet as CSV files, generating RDF files, validating them for correctness, and producing the HTML documentation.
+The development and maintenance of DPV takes place primarily through shared spreadsheets (see [code/vocab_csv](https://github.com/w3c/dpv/tree/master/code/vocab_csv) folder). The terms and their annotated metadata are declared in the spreadsheet, and used as input to generate the RDF files and HTML documentation through the [code](https://github.com/w3c/dpv/tree/master/code) tooling. The `code` tool is a collection of Python scripts to assist in the automation of downloading the spreadsheet as CSV files, generating RDF files, validating them for correctness, and producing the HTML documentation.
 
 Therefore, whenever adding a new term or changing existing ones, the following steps are recommended to update the DPV vocabulary and documentation:
 
 1. Make changes appropriately in the shared spreadsheet. The links to this are available to the DPVCG members. For others, please see the CSV files in `code/vocab_csv`. Ideally, create an GitHub issue for discussions and follow ups.
 2. Use the tooling in [code](https://github.com/w3c/dpv/tree/master/code) to download the spreadsheet, generate RDF, test it, generate HTML output. 
-3. Manually inspect whether the changes have been made. Tools, scripts, and software in general can propogate errors silently. 
+3. Manually inspect whether the changes have been made. Tools, scripts, and software in general can propagate errors silently. 
 4. The variables and parameters in  [code](https://github.com/w3c/dpv/tree/master/code/) tooling can be used to define the path where files are exported to can be set to the `dpv` repository to make changes in this directory. For e.g. `EXPORT_DPV_HTML_PATH = ~/code/dpvcg/dpv` will generate the HTML documentation in the `dpv` directory. 
 5. Submit a pull-request for merging with the repository.
 
