@@ -8,7 +8,7 @@ The DPVCG is the primary forum for contributions and participations regarding th
 
 To suggest a new term, we request following information:
 
-> Please ensure the terms follow the [style guides](./code/style-guide.md)
+> Please ensure the terms follow the [style guides](https://github.com/w3c/dpv/blob/master/code/style-guide.md)
 
 * _term_ 
 * _description of the term_
