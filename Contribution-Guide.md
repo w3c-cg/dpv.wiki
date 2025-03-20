@@ -8,14 +8,14 @@ The DPVCG is the primary forum for contributions and participations regarding th
 
 To suggest a new term, we request following information:
 
-> Please ensure the terms follow the [style guides](https://github.com/w3c/dpv/blob/master/code/style-guide.md)
+> Please ensure the terms follow the [[Style Guide]]
 
-* _term_ 
-* _description of the term_
-* whether it should be a _class_ or _a property_
-* relation to existing term(s) in DPV e.g. through sub-classes
-* source (where applicable)
-* justification or relevance of why this term should be added (where not obvious)
+- _term_ 
+- _description of the term_
+- whether it should be a _class_ or _a property_
+- relation to existing term(s) in DPV e.g. through sub-classes
+- source (where applicable)
+- justification or relevance of why this term should be added (where not obvious)
 
 Suggestions are welcome via the group's meetings, mailing list, and GitHub issues.
 
@@ -38,7 +38,7 @@ Therefore, whenever adding a new term or changing existing ones, the following s
 1. Make changes appropriately in the shared spreadsheet. The links to this are available to the DPVCG members. For others, please see the CSV files in `code/vocab_csv`. Ideally, create an GitHub issue for discussions and follow ups.
 2. Use the tooling in [code](https://github.com/w3c/dpv/tree/master/code) to download the spreadsheet, generate RDF, test it, generate HTML output. 
 3. Manually inspect whether the changes have been made. Tools, scripts, and software in general can propagate errors silently. 
-4. The variables and parameters in  [code](https://github.com/w3c/dpv/tree/master/code/) tooling can be used to define the path where files are exported to can be set to the `dpv` repository to make changes in this directory. For e.g. `EXPORT_DPV_HTML_PATH = ~/code/dpvcg/dpv` will generate the HTML documentation in the `dpv` directory. 
+4. The variables and parameters in [code](https://github.com/w3c/dpv/tree/master/code/) tooling can be used to define the path where files are exported to can be set to the `dpv` repository to make changes in this directory. For e.g. `EXPORT_DPV_HTML_PATH = ~/code/dpvcg/dpv` will generate the HTML documentation in the `dpv` directory. 
 5. Submit a pull-request for merging with the repository.
 
 ## Getting help and assistance
