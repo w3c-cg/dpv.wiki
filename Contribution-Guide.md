@@ -33,7 +33,7 @@ Fixes, corrections to the terms are considered as issues and can be submitted si
 > 
 > (2) DO NOT make changes over the `master` branch - use the `dev` branch to make changes or raise PRs
 
-For info on how to generate the outputs, see [Documentation Generation](Documentation-Generation.md).
+For info on how to generate the outputs, see [[Documentation-Generation]]
 
 
 ## Getting help and assistance
