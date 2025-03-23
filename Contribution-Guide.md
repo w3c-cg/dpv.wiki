@@ -1,5 +1,8 @@
 # DPV Contribution Guide
 
+> **Note:** It is not recommended to submit PRs without checking this guide first. PRs are not necessary to get attribution or to be listed as a contributor. We add contributors also by using git acknowledgements i.e. using `Authored-by` or `Co-authored-by`. Therefore, it is strongly recommended to discuss the proposal before submitting a PR to avoid potential issues in the submission and to make the best use of available time.
+
+
 ## Contribution / Participation
 
 The DPVCG is the primary forum for contributions and participations regarding the DPV. As such, all decisions and resolutions will be conducted through the group's meetings and call. Membership in DPVCG is not necessary to contribute to DPV, but is recommended for participating in the group's decision making process. Contributions and questions can be sent to the group's [public mailing list](https://lists.w3.org/Archives/Public/public-dpvcg/) or expressed as [GitHub issues](https://github.com/dpvcg/dpv/issues). 
@@ -35,6 +38,12 @@ Fixes, corrections to the terms are considered as issues and can be submitted si
 
 For info on how to generate the outputs, see [[Documentation-Generation]]
 
+## PR Checklist
+
+- _The PR SHALL NOT make changes to the `master` branch unless this was agreed upon beforehand._ Why: By default, PRs should aim to make changes to the `dev` branch as that is where development happens. The `master` branch is intended for completed work (primarily), and making changes to published work is not recommended. There is also a risk that changes to `master` branch will be out of sync with other changes made in `dev` branch.
+- _The PR SHALL NOT include changes to RDF and HTML files._ Why: DPV's documentation generation happens via a workflow consisting of managing spreadsheets used for discussions, which are then used to generate the RDF, and then the HTML using Jinja2 templates. A PR adding/fixing something only in the RDF/HTML 'output' will not be in snyc with the 'input'. Instead, please [open a new issue](https://github.com/w3c/dpv/issues/new) with the suggested changes. 
+- _The PR SHALL NOT make changes to CSVs in `vocab_csv` or other source folders._ Why: The CSVs are an export of spreadsheets maintained online for convenience and discussions. Why the repo downloads them and uses them as the canonical source of data, if changes are made to CSVs without reflecting them back to the online spreadsheets, there will be a discrepancy in both, and a chance that the change is overwritten the next time the spreadsheets are downloaded. Recommendation is to make changes in the spreadsheet if you have access, or to discuss the PR before making changes (e.g. in an issue).
+- _The PR SHALL NOT make changes to a large number of files._ Why: This makes code review difficult. Since most of these files are the outputs, only the changes to the source files should be made in the PR. The outputs can then be generated alongside any other pending change. This will also help keep the history clean and to make it easy to revert changes in needed.
 
 ## Getting help and assistance
 
