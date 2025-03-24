@@ -1,5 +1,3 @@
-# Documentation generation
-
 The development and maintenance of DPV takes place primarily through shared spreadsheets (see [code/vocab_csv](https://github.com/w3c/dpv/tree/master/code/vocab_csv) folder). The terms and their annotated metadata are declared in the spreadsheet, and used as input to generate the RDF files and HTML documentation through the [code](https://github.com/w3c/dpv/tree/master/code) tooling. The `code` tool is a collection of Python scripts to assist in the automation of downloading the spreadsheet as CSV files, generating RDF files, validating them for correctness, and producing the HTML documentation.
 
 The documentation generator is responsible for producing the HTML and RDF-based outputs. It downloads a bunch of spreadsheets containing the data for DPV and other vocabularies (such as DPV-GDPR), converts it to RDF serialisations, and generates HTML documentation using the W3C ReSpec template.
@@ -100,3 +98,17 @@ the changes will still need to be synced back to the GSheets.
 1. Fixing an error in the vocabulary terms i.e. term label, property, annotation --> Make the changes in the Google Sheet, and run the `100` script to download CSV, then `200` to produce RDF, then `300` to produce HTML.
 2. Fixing an error in serialisation e.g. rdf:Property is defined as rdfs:Propety --> Make the changes in the `200` script for generating RDF, and `300` script to generate HTML
 3. Changing content in HTML documentation e.g. change motivation paragraph --> Make the changes in the relevant `template` and `300` script to generate HTML
+
+## Release Checklist
+
+The following checklist lists actions which must be completed upon finalisation and publication of a release
+
+**Pre-release**
+
+- [ ] Update `README.md` in repo root with info on latest version
+- [ ] Update `404.html` with links to latest version
+
+**Post-release**
+
+- [ ] Update #145 with announcement
+- [ ] Post announcement on DPVCG mailing list
