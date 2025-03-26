@@ -107,6 +107,15 @@ The following checklist lists actions which must be completed upon finalisation 
 
 - [ ] Update `README.md` in repo root with info on latest version
 - [ ] Update `404.html` with links to latest version
+- [ ] Update version numbers
+  - [ ] Version mentions in `<version>/README.md`
+  - [ ] Version mentions in `README.md` in root
+  - [ ] `version`, `date-released`, and `title`s values in `CITATION.cff` in root
+  - [ ] `DPV_VERSION` and related constants in `code/vocab_management.py`
+  - [ ] `VERSION` in `code/900_generate_releases.sh`
+- [ ] Update versioned IRIs
+  - [ ] In Jinja templates
+  - [ ] In rewrite rules in `w3id_config/.htaccess`
 
 **Post-release**
 
