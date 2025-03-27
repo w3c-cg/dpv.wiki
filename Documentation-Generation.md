@@ -12,7 +12,8 @@ If you have updated concepts or want to regenerate the spreadsheets from which a
 
 If you want to generate the RDF files - `./200_serialise_RDF.py` which will will create RDF serialisations for all DPV modules and extensions.
 
-If you want to generate the HTML files - `./300_generate_HTML.py` will generate HTML documentation for all DPV modules and extensions. To only generate the HTML for guides, use `./300_generate_HTML.py --guides`.
+If you want to generate the HTML files - `./300_generate_HTML.py` will generate HTML documentation for all DPV modules and extensions.
+To also generate the HTML for guides, use `./300_generate_HTML.py --guides`.
 
 To generate the zip files for publishing DPV releases on GitHub, use `./900_generate_releases.sh`, which will produce zip files in `releases` folder.
 
@@ -58,7 +59,10 @@ The way the RDF generation works is as follows:
 
 The `./300_generate_HTML.py` script is used to produce the HTML documentation for all DPV modules and extensions. This uses `jinja2` to render the HTML file from a template. The RDF data is loaded for each vocabulary and its modules for all RDF filepaths as defined in `vocab_management.py`. The data is stored in-memory as a giant dictionary so that lookups can be performed across extensions (e.g. to get the label of a parent concept from another vocabulary). See `vocab_management.py` file for export paths and the configuration of each template assigned to a vocabulary or module.
 
-This script also produces the guides HTML files. By default, it will do this automatically after producing all the RDF documentation. To only produce the guides, use the `--guides` flag.
+This script can also produces the guides and the mappings HTML files.
+By default, it will not do this automatically.
+To produce the guides, use the `--guides` flag.
+To produce the mappings, use the `--mappings` flag.
 
 ### Testing using SHACL
 
