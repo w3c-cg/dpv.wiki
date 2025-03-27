@@ -116,6 +116,7 @@ The following checklist lists actions which must be completed upon finalisation 
 - [ ] Update versioned IRIs
   - [ ] In Jinja templates
   - [ ] In rewrite rules in `w3id_config/.htaccess`
+  - [ ] The link for "Search Index" in Abstract-DPV Specifications section
 
 **Post-release**
 
