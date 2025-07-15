@@ -14,6 +14,13 @@ Suggested categories for sources:
 * Blog posts, reports, and other informal articles
 * Social media communications or mentions of interest
 
+= Standards/Specifications using DPV =
+
+* [ISO/IEC TS 27560:2023 Privacy technologies — Consent record information structure](https://www.iso.org/standard/80392.html) - uses DPV in Appendix to represent examples of consent records/receipts
+* [HealthDCAT-AP](https://healthdcat-ap.github.io/) - under-development spec for implementing EU Health Dataspaces which uses DPV properties
+* [MLDCAT-AP](https://github.com/SEMICeu/MLDCAT-AP/) - under-development spec for sharing ML models/datasets which uses DPV properties
+* [IEEE P7012 Draft Standard for Machine Readable Personal Privacy Terms](https://standards.ieee.org/ieee/7012/7192/) - under-development standard which uses DPV to define terms
+
 = Application of DPV in a particular task or use case =
 
 This section lists publications that describe use of DPV in specific applications and use-cases.
