@@ -6,7 +6,7 @@ Therefore, whenever adding a new term or changing existing ones, the following s
 
 ## Quick Summary
 
-There are 3 scripts to executre for each of the three tasks.
+There are 3 scripts to execute for each of the three tasks.
 
 If you have updated concepts or want to regenerate the spreadsheets from which all RDF and HTML is produced - use `./100_download_CSV.py` (by default it will download and extract all spreadsheets). You can use `--ds <name>` to only download and extract specific spreadsheets. See the _Downloading CSV data_ section below for more information on this.
 
@@ -27,12 +27,12 @@ To change metadata and config for the above processes, see `vocab_management.py`
 
 The below are optional additional requirements for publishing DPV in alternate serialisations:
 
-- Ontology Converter v2.0 from https://github.com/sszuev/ont-converter (grab the latest release from https://github.com/sszuev/ont-converter/releases) - required to convert RDF to Manchester Syntax with `201` script.
+- Ontology Converter v2.0 from <https://github.com/sszuev/ont-converter> (grab the latest release from <https://github.com/sszuev/ont-converter/releases>) - required to convert RDF to Manchester Syntax with `201` script.
 
 The below are optional additional requirements for validations using SHACL:
 
 - Java runtime 18+ (preferably as close to the latest version as possible) - for executing SHACL validations (this is optional)
-- TopBraid SHACL validation binary from https://github.com/TopQuadrant/shacl (grab the latest release from https://repo1.maven.org/maven2/org/topbraid/shacl/)
+- TopBraid SHACL validation binary from <https://github.com/TopQuadrant/shacl> (grab the latest release from <https://repo1.maven.org/maven2/org/topbraid/shacl/>)
 
 ## How everything works
 
@@ -48,9 +48,9 @@ This uses `rdflib` to generate the RDF data from CSV. Namespaces are manually re
 
 The way the RDF generation works is as follows:
 
-- In `vocab_management.py`, the CSV file path is associated with a _schema_ in the `CSVFILES` variable. For example, _classes_, _properties_, and _taxonomy_ are schemas commonly used for most CSVs. 
-- The schema is a reference to a dict in `vocab_schemas.py` where each CSV column is mapped to a function in `vocab_funcs.py`. 
-- The generator in `300` script takes each row, and calls the appropriate function by passing the specific cell and the entire row as values (along with others stuff like currently used namespace). 
+- In `vocab_management.py`, the CSV file path is associated with a _schema_ in the `CSVFILES` variable. For example, _classes_, _properties_, and _taxonomy_ are schemas commonly used for most CSVs.
+- The schema is a reference to a dict in `vocab_schemas.py` where each CSV column is mapped to a function in `vocab_funcs.py`.
+- The generator in `300` script takes each row, and calls the appropriate function by passing the specific cell and the entire row as values (along with others stuff like currently used namespace).
 - The function returns a list of triples which are added to the current graph being generated.
 - In addition to the above, the generator `300` script also deals with modules and extensions by using the metadata/config variables in `vocab_management.py`.
 - The generator `300` script outputs the RDF files using RDFS+SKOS serialisation, then converts them to OWL using SPARQL CONSTRUCT queries. In addition, it can also add in custom OWL-only triples at this stage.
@@ -72,7 +72,7 @@ The folder `shacl_shapes` holds the constraints in `shapes.ttl` to verify the vo
 
 The script uses `DATA_PATHS` to declare what data files should be validated. Currently, it will only validate `Turtle (.ttl)` files for simplicity as all files are duplicate serialisations of each other. The variable `SHAPES` declares the list of shape files to use. For each folder in `DATA_PATHS`, the script will execute the SHACL binary to check constraints defined in each of the `SHAPES` files.
 
-To execute the tests, and to use the TopBraid SHACL binary, download the latest release from [maven](https://repo1.maven.org/maven2/org/topbraid/shacl/), extract it somewhere and note the path of the folder. Export `SHACLROOT` in the shell the script is going to run in (or e.g. save it in the bash profile) to the path of the folder. To be more precise, `$SHACLROOT/shaclvalidate.sh` should result in the binary being executed. 
+To execute the tests, and to use the TopBraid SHACL binary, download the latest release from [maven](https://repo1.maven.org/maven2/org/topbraid/shacl/), extract it somewhere and note the path of the folder. Export `SHACLROOT` in the shell the script is going to run in (or e.g. save it in the bash profile) to the path of the folder. To be more precise, `$SHACLROOT/shaclvalidate.sh` should result in the binary being executed.
 
 The output of the script lists the data and shapes files being used in the validation process, the number of errors found, and a list of data nodes and the corresponding failure message.
 
@@ -99,9 +99,9 @@ the changes will still need to be synced back to the Google Sheets.
 
 ## FAQ
 
-1. Fixing an error in the vocabulary terms e.g., term label, property, annotation --> Make the changes in the Google Sheets, and run the `100` script to download CSV, then `200` to produce RDF, then `300` to produce HTML
-2. Fixing an error in serialisation e.g., `rdf:Property` is defined as `rdfs:Propety` --> Make the changes in the `200` script for generating RDF, and `300` script to generate HTML
-3. Changing content in HTML documentation e.g., change motivation paragraph --> Make the changes in the relevant `template` and `300` script to generate HTML
+1. Fixing an error in the vocabulary terms e.g., term label, property, annotation --> Make the changes in the Google Sheets, and run the `100` script to download CSV, then `200` to produce RDF, then `300` to produce HTML.
+2. Fixing an error in serialisation e.g., `rdf:Property` is defined as `rdfs:Propety` --> Make the changes in the `200` script for generating RDF, and `300` script to generate HTML.
+3. Changing content in HTML documentation e.g., change motivation paragraph --> Make the changes in the relevant `template` and `300` script to generate HTML.
 
 ## Using UV
 
@@ -117,7 +117,7 @@ uv pip freeze > requirements.txt
 
 The following checklist lists actions which must be completed upon finalisation and publication of a release
 
-**Pre-release**
+### Pre-release
 
 - [ ] Update `README.md` in repo root with info on latest version
 - [ ] Update `404.html` with links to latest version
@@ -132,7 +132,7 @@ The following checklist lists actions which must be completed upon finalisation 
     - [ ] The link for "Search Index" in the DPV Specifications paragraph in `code/jinja2_resources/macro_dpv_document_family.jinja2`
   - [ ] In rewrite rules in `w3id_config/.htaccess`
 
-**Post-release**
+### Post-release
 
 - [ ] Update #145 with announcement
 - [ ] Post announcement on DPVCG mailing list
