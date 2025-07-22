@@ -40,7 +40,7 @@ The below are optional additional requirements for validations using SHACL:
 
 `./100_download_CSV.py` will download the CSV data from a Google Sheets document and store it in the `vocab_csv` path specified. The outcome will be a CSV file for each sheet. To only download and generate the CSVs for specific modules/extensions, use `--ds <name>` where `name` is the key in `DPV_FILES` present in the script. E.g. to download spreadsheets containing purposes, use `--ds purpose_processing`. Running the script without any parameters will download and extract all spreadsheets.
 
-This uses the Google Sheet export link to download the sheet data in CSV form. Needs specifying the document ID in `DPV_DOCUMENT_ID` variable and listing the sheet name(s) in `DPV_SHEETS`. The default save path for CSV is `vocab_csv`. This results in downloading the Google Sheet as a Excel spreadsheet and then locally exporting each tab as a CSV file.
+This uses the Google Sheets export link to download the sheet data in CSV form. Needs specifying the document ID in `DPV_DOCUMENT_ID` variable and listing the sheet name(s) in `DPV_SHEETS`. The default save path for CSV is `vocab_csv`. This results in downloading the Google Sheets as an Excel spreadsheet and then locally exporting each tab as a CSV file.
 
 ### Converting to RDF
 
@@ -48,12 +48,12 @@ This uses `rdflib` to generate the RDF data from CSV. Namespaces are manually re
 
 The way the RDF generation works is as follows:
 
-. In `vocab_management.py`, the CSV file path is associated with a _schema_ in the `CSVFILES` variable. For example, _classes_, _properties_, and _taxonomy_ are schemas commonly used for most CSVs. 
-. The schema is a reference to a dict in `vocab_schemas.py` where each CSV column is mapped to a function in `vocab_funcs.py`. 
-. The generator in `300` script takes each row, and calls the appropriate function by passing the specific cell and the entire row as values (along with others stuff like currently used namespace). 
-. The function returns a list of triples which are added to the current graph being generated.
-. In addition to the above, the generator `300` script also deals with modules and extensions by using the metadata/config variables in `vocab_management.py`.
-. The generator `300` script outputs the RDF files using RDFS+SKOS serialisation, then converts them to OWL using SPARQL CONSTRUCT queries. In addition, it can also add in custom OWL-only triples at this stage.
+- In `vocab_management.py`, the CSV file path is associated with a _schema_ in the `CSVFILES` variable. For example, _classes_, _properties_, and _taxonomy_ are schemas commonly used for most CSVs. 
+- The schema is a reference to a dict in `vocab_schemas.py` where each CSV column is mapped to a function in `vocab_funcs.py`. 
+- The generator in `300` script takes each row, and calls the appropriate function by passing the specific cell and the entire row as values (along with others stuff like currently used namespace). 
+- The function returns a list of triples which are added to the current graph being generated.
+- In addition to the above, the generator `300` script also deals with modules and extensions by using the metadata/config variables in `vocab_management.py`.
+- The generator `300` script outputs the RDF files using RDFS+SKOS serialisation, then converts them to OWL using SPARQL CONSTRUCT queries. In addition, it can also add in custom OWL-only triples at this stage.
 
 ### Generating HTML documentation
 
@@ -92,16 +92,26 @@ used.
 
 For spell check in RDF / source, currently this is best done in the source
 tool e.g. Google Sheets has a spell check option which should be used to
-check for english valid terms. Running `aspell` on a CSV can be cumbersome
+check for English valid terms. Running `aspell` on a CSV can be cumbersome
 and difficult to complete as there are a large number of files to process.
 Another reason to prefer the source tool is that if the CSV are modified,
-the changes will still need to be synced back to the GSheets.
+the changes will still need to be synced back to the Google Sheets.
 
 ## FAQ
 
-1. Fixing an error in the vocabulary terms e.g., term label, property, annotation --> Make the changes in the Google Sheet, and run the `100` script to download CSV, then `200` to produce RDF, then `300` to produce HTML
+1. Fixing an error in the vocabulary terms e.g., term label, property, annotation --> Make the changes in the Google Sheets, and run the `100` script to download CSV, then `200` to produce RDF, then `300` to produce HTML
 2. Fixing an error in serialisation e.g., `rdf:Property` is defined as `rdfs:Propety` --> Make the changes in the `200` script for generating RDF, and `300` script to generate HTML
 3. Changing content in HTML documentation e.g., change motivation paragraph --> Make the changes in the relevant `template` and `300` script to generate HTML
+
+## Using UV
+
+Notes from Harsh: I have switched to using [uv](https://docs.astral.sh/uv/) as the Python tooling of choice to replace pip, venv, and a bunch of other stuff. This is not necessary to use, but is recommended (it's fast!).
+
+```shell
+uv run <file> <params>
+uv lock --upgrade 
+uv pip freeze > requirements.txt
+```
 
 ## Release Checklist
 
