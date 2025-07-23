@@ -127,6 +127,8 @@ The following checklist lists actions which must be completed upon finalisation 
   - [ ] `version`, `date-released`, and `title`s values in `CITATION.cff` in root
   - [ ] `DPV_VERSION` and related constants in `code/vocab_management.py`
   - [ ] `VERSION` in `code/900_generate_releases.sh`
+- [ ] Update "Changelog" section in each extension
+- [ ] Update `changelog.html` in repo root
 - [ ] Update versioned IRIs/links
   - [ ] In Jinja templates
     - [ ] The link for "Search Index" in the DPV Specifications paragraph in `code/jinja2_resources/macro_dpv_document_family.jinja2`
