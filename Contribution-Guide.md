@@ -38,6 +38,16 @@ Fixes, corrections to the terms are considered as issues and can be submitted si
 
 For info on how to generate the outputs, see [[Documentation-Generation]]
 
+## Guidelines for accepting non-authoritative contributions
+
+Here _authoritative_ refers to works produced by or under laws, standards by formal bodies (e.g. ISO, IEEE, W3C), or widely accepted/used (de-facto standards). For accepting _large_ contributions, e.g. adoption of a guide, a framework, or a new extension, the below questions are curated to support the decision making process on how to discuss and decide their addition to the DPVCG's works.
+
+1) Is it open? (i.e. the work being submitted is not proprietary, copyrighted, as this falls afoul of the W3C policies on contributions)
+2) Why is it being put here / proposed here? Why not elsewhere?
+3) Does it fit the scope of the DPVCG?
+4) How does it relate to existing DPVCG work? E.g. is it extending any of these, and thus merits from being part of the DPVCG?
+5) What is the effort required to integrate it? Maintain it? Is this support reciprocally provided by the contributors? Are they members of the DPVCG?
+
 ## PR Checklist
 
 - _The PR SHALL NOT make changes to the `master` branch unless this was agreed upon beforehand._ Why: By default, PRs should aim to make changes to the `dev` branch as that is where development happens. The `master` branch is intended for completed work (primarily), and making changes to published work is not recommended. There is also a risk that changes to `master` branch will be out of sync with other changes made in `dev` branch.
