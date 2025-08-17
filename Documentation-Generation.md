@@ -117,6 +117,15 @@ uv pip freeze > requirements.txt
 
 The following checklist lists actions which must be completed upon finalisation and publication of a release
 
+### Quality Assurance
+
+- [ ] run `200` script and ensure all RDF and CSV outputs are consistent (there are no fluctuating changes)
+- [ ] run `290` script for SHACL shape validations which are in `code/shacl_shapes` and ensure output is `VALIDATION PASSED`. If otherwise, the report is generated in `validation.html` to assist in fixing the issues
+- [ ] run `300` script and ensure all HTML outputs are consistent (there are no fluctuating changes)
+- [ ] change `SERIALIZATION_SET` in `vocab_management.py` to `FINAL` and generate additional RDF outputs
+- [ ] for each vocabulary, test with [OOPS!](https://oops.linkeddata.es/) using the RDF/HTML (`.rdf`) -- see note at end 
+- [ ] for each vocabulary, test with [FOOPS!)(https://foops.linkeddata.es/) -- see note at end
+
 ### Pre-release
 
 - [ ] Update `README.md` in repo root with info on latest version
@@ -138,3 +147,8 @@ The following checklist lists actions which must be completed upon finalisation 
 
 - [ ] Update #145 with announcement
 - [ ] Post announcement on DPVCG mailing list
+
+### Testing with OOPS! and FOOPS!
+
+- false positives:
+  - `P34: Untyped class`: Untyped class means a concept was used as if it was a Class, but it hasn't been declared as such. This is because OOPS! just assumes that the input is a hardcore OWL ontology and thus requires ALL concepts used to be declared within the input graph/file -- even if they are external references. This is the default behaviour when a file is exported from OWL tools like Jena and Protege. Since this is not how the DPV is modelled and provided, this issue is a false-positive and is ignored in quality assurance. This issue will occur in extensions where the parent concept is not part of the extension, e.g. concept in TECH references DPV concept which is not defined in the TECH extension.
