@@ -22,7 +22,7 @@ To change metadata and config for the above processes, see `vocab_management.py`
 ## Requirements
 
 - Internet connectivity - for downloading the spreadsheets from Google Sheets hosting the DPV terms and metadata with `100` script.
-- Python 3.11+ (preferably as close to the latest version as possible) - for executing scripts
+- Python 3.12+ (preferably as close to the latest version as possible) - for executing scripts
 - Python modules to be installed using `pip` - see `requirements.txt`
 
 The below are optional additional requirements for publishing DPV in alternate serialisations:
