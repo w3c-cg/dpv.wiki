@@ -21,6 +21,10 @@ Suggested categories for sources:
 * [https://github.com/SEMICeu/MLDCAT-AP/ MLDCAT-AP] - under-development spec for sharing ML models/datasets which uses DPV properties
 * [https://standards.ieee.org/ieee/7012/7192/ IEEE P7012 Draft Standard for Machine Readable Personal Privacy Terms] - under-development standard which uses DPV to define terms
 
+= Policy =
+
+The DPVCG has been referenced in the Interoperability Europe's Rolling ICT Standardisation document under the 'ePrivacy' section [https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/eprivacy-rp2025 2025], [https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/eprivacy-rp2024 2024], [https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/eprivacy-rp2023 2023], [https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/e-privacy-0 2022], [https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/e-privacy 2021], [https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/eprivacy-rp2020 2020]
+
 = Application of DPV in a particular task or use case =
 
 This section lists publications that describe use of DPV in specific applications and use-cases.
