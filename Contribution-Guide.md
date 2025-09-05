@@ -1,5 +1,3 @@
-# DPV Contribution Guide
-
 > **Note:** It is not recommended to submit PRs without checking this guide first. PRs are not necessary to get attribution or to be listed as a contributor. We add contributors also by using git acknowledgements i.e. using `Authored-by` or `Co-authored-by`. Therefore, it is strongly recommended to discuss the proposal before submitting a PR to avoid potential issues in the submission and to make the best use of available time.
 
 
