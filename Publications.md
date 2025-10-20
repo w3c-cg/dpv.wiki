@@ -34,6 +34,11 @@ including DPV and DPV-GDPR.
 When listing a presentation, please add information regarding title,
 date, venue, link to the presentation slides/video.
 
+**2025**
+
+- "Advancing legal compliance in the Solid ecosystem with DPV" presented by Beatriz Esteves at [Solid Symposium 2025](https://solidweb.me/bbuelens/sosy2025/index.html). See
+  [slides](https://w3id.org/people/besteves/slides/2025/SoSy-ELSA).
+
 **2022**
 
 - "Data Privacy Vocabulary (DPV) - Semantics for GDPR and Personal Data
