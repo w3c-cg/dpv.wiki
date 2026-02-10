@@ -1,10 +1,25 @@
-This page acts as a guide for maintainers and provides a space to collect development practices and 'collective wisdom' e.g. checklists for releases, github repo maintainence, and other practices that are the responsibility of maintainers and are distinct from development concerns (e.g. style choices, grammatical preferences).
+This page acts as a guide for maintainers and provides a space to collect development practices and 'collective wisdom' e.g. checklists for releases, GitHub repo maintainence, and other practices that are the responsibility of maintainers and are distinct from development concerns (e.g. style choices, grammatical preferences).
 
 ## New Version Checklist
 
 > TODO
 
+- Update version number in diagrams and diagram captions
+
 ## Release Checklist
 
 > TODO
 
+- Recheck version number in diagrams and diagram captions
+- README:
+  - Update the version number in relevant places.
+
+    For example, in the IRI at:
+
+    > The versionless base IRI, e.g. https://w3id.org/dpv, always points to the latest release which is a versioned IRI, e.g. https://w3id.org/dpv/X.Y for vX.Y.
+
+    the "Final Reports" section: 
+
+    > Below are reports corresponding to the latest release vX.Y.
+
+  - Recheck the "Funding Acknowledgements" if it is up-to-date
