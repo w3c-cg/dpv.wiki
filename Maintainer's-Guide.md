@@ -17,7 +17,6 @@ This page acts as a guide for maintainers and provides a space to collect develo
 
 - [ ] w3id.org redirections
 - [ ] Diagrams: Recheck version number in diagrams and diagram captions
-README:
 - [ ] README: Recheck the "Funding Acknowledgements" if it is up-to-date
 - [ ] homepage (index.html) and 404: Check each links in the page,
       each should bring to an intended location
