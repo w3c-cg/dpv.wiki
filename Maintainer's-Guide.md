@@ -23,3 +23,4 @@ This page acts as a guide for maintainers and provides a space to collect develo
 - Diagrams: Recheck version number in diagrams and diagram captions
 README:
 - README: Recheck the "Funding Acknowledgements" if it is up-to-date
+- Links: Test each link in homepage (index) and in 404 page, each should bring to an intended location
