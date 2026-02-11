@@ -4,22 +4,22 @@ This page acts as a guide for maintainers and provides a space to collect develo
 
 > TODO
 
-- Update version number in diagrams and diagram captions
+- Diagrams: Update version number in diagrams and diagram captions
+- README: Update the version number in relevant places.
+
+  For example, in the IRI at:
+
+  > The versionless base IRI, e.g. https://w3id.org/dpv, always points to the latest release which is a versioned IRI, e.g. https://w3id.org/dpv/X.Y for vX.Y.
+
+  the "Final Reports" section: 
+
+  > Below are reports corresponding to the latest release vX.Y.
 
 ## Release Checklist
 
 > TODO
 
-- Recheck version number in diagrams and diagram captions
-- README:
-  - Update the version number in relevant places.
-
-    For example, in the IRI at:
-
-    > The versionless base IRI, e.g. https://w3id.org/dpv, always points to the latest release which is a versioned IRI, e.g. https://w3id.org/dpv/X.Y for vX.Y.
-
-    the "Final Reports" section: 
-
-    > Below are reports corresponding to the latest release vX.Y.
-
-  - Recheck the "Funding Acknowledgements" if it is up-to-date
+- w3id.org redirections
+- Diagrams: Recheck version number in diagrams and diagram captions
+README:
+- README: Recheck the "Funding Acknowledgements" if it is up-to-date
