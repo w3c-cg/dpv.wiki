@@ -25,6 +25,7 @@ This page acts as a guide for maintainers and provides a space to collect develo
   - [ ] Recheck preferred names and spelling of names
   - [ ] Recheck affiliations if it is up-to-date
 - [ ] README
+  - [ ] Check version number in IRIs points to latest version
   - [ ] Recheck the "Funding Acknowledgements" if it is up-to-date
 - [ ] homepage (index.html) and 404
   - [ ] Check each links in the page,
