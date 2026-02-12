@@ -18,10 +18,14 @@ This page acts as a guide for maintainers and provides a space to collect develo
 - [ ] w3id.org redirections
 - [ ] Release notes
   - [ ] Breaking changes and deprecations
-- [ ] Diagrams: Recheck version number in diagrams and diagram captions
+- [ ] Diagrams
+  - [ ] Recheck version number in diagrams
+  - [ ] Recheck version number in diagram captions
 - [ ] Contributor list
   - [ ] Recheck preferred names and spelling of names
   - [ ] Recheck affiliations if it is up-to-date
-- [ ] README: Recheck the "Funding Acknowledgements" if it is up-to-date
-- [ ] homepage (index.html) and 404: Check each links in the page,
-      each should bring to an intended location
+- [ ] README
+  - [ ] Recheck the "Funding Acknowledgements" if it is up-to-date
+- [ ] homepage (index.html) and 404
+  - [ ] Check each links in the page,
+        each should bring to an intended location, no deadlink
