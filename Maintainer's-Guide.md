@@ -16,6 +16,8 @@ This page acts as a guide for maintainers and provides a space to collect develo
 > TODO
 
 - [ ] w3id.org redirections
+- [ ] Release notes
+  - [ ] Breaking changes and deprecations
 - [ ] Diagrams: Recheck version number in diagrams and diagram captions
 - [ ] Contributor list
   - [ ] Recheck preferred names and spelling of names
