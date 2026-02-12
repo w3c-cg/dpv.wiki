@@ -53,6 +53,20 @@ Here _authoritative_ refers to works produced by or under laws, standards by for
 - _The PR SHALL NOT make changes to CSVs in `vocab_csv` or other source folders._ Why: The CSVs are an export of spreadsheets maintained online for convenience and discussions. Why the repo downloads them and uses them as the canonical source of data, if changes are made to CSVs without reflecting them back to the online spreadsheets, there will be a discrepancy in both, and a chance that the change is overwritten the next time the spreadsheets are downloaded. Recommendation is to make changes in the spreadsheet if you have access, or to discuss the PR before making changes (e.g. in an issue).
 - _The PR SHALL NOT make changes to a large number of files._ Why: This makes code review difficult. Since most of these files are the outputs, only the changes to the source files should be made in the PR. The outputs can then be generated alongside any other pending change. This will also help keep the history clean and to make it easy to revert changes in needed.
 
+## Modelling legal concepts
+
+> note this section is a draft / for discussion
+
+- We follow the structure of the ELI schema used by EU Publications Office -- [see table row - Subdivision](https://op.europa.eu/documents/3938058/4024035/ELI+template+components.pdf/02774e60-00ab-6405-2796-f9b222646a00?t=1532005394000). 
+- A '(sub)division' can be a Chapter, Section, Article, Paragraph, and Point, and is separated by a dash, and the "id" (e.g. 1 or a) should match what is declared in the text. 
+- If paragraphs and points are given number/letters - then we use them as they are. If they are not, then we do not need to add them unless these are necessary to identify the concept. For example, if there are three un-numbered paras in an article, then we do not need to add a number unless we specifically want to differentiate between the paras. Stating Art.X-concept is sufficient.
+- Legal clauses numbers should only be used in IRIs when necessary, such as to describe legal basis and rights. In other cases, modelling the concept without the clause number is preferred. 
+- Example - EU-GDPR extension: We only add clause numbers for the legal basis and the rights. In GDPR, as each Article has a unique number, we use the prefix 'A' with the article number, e.g. `A6` to refer to Article 6. This is then followed by point/para with the given number or letter, e.g. `A6-1-a` for Article 6 para 1 point a. 
+- Example - DE-GDNG extension: In GDNG, "§" is used as a symbol for "Paragraph". Therefore we use the prefix 'P' with the paragraph number, e.g. `P6` to refer to Paragraph 6, and similarly `P6-1-a` to refer to Paragraph 6 point 1 sub-point a.
+- If a legal clause has more than one concept to be modelled under the same clause number, then additional suffixes are added to distinguish the two concepts. These suffixes can be numbers, letters, or labels - based on the concept being modelled.
+- Example - EU-GDPR extension: The clause Article 6(1)(b) is commonly used to refer to the legal basis for contract. However, the text states two separate legal bases: "enter into contract" and "performance of contract". To represent these, a concept `A6-1-b` is first defined for the entire clause with the given clause number, and is then extended as `A6-1-b-enter-into-contract` and `A6-1-b-contract-performance` to distinguish between the two concepts sharing the same clause number.
+- It is not necessary to model each parent Chapter, Article, Section, Paragraph, etc. unless the concept is needed to represent them. For example, in the above, `A6-1-b` models the entire clause, but `A6-1` or `A6` is not provided as a concept. Another example are the principles, which are not defined using their clause numbers, but are directly stated as concepts, e.g. `LawfulnessPrinciple`.
+
 ## Getting help and assistance
 
 If you're unsure about something, or would like clarifications, or suggestions - please communicate with us or open an issue. We would be happy to help.
