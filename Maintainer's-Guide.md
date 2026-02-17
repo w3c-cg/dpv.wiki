@@ -17,7 +17,7 @@ This page acts as a guide for maintainers and provides a space to collect develo
 
 - [ ] w3id.org redirections
 - [ ] Release notes
-  - [ ] Breaking changes and deprecations
+  - [ ] Breaking changes and deprecation
 - [ ] Diagrams
   - [ ] Recheck version number in diagrams
   - [ ] Recheck version number in diagram captions
