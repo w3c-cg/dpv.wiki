@@ -30,3 +30,6 @@ This page acts as a guide for maintainers and provides a space to collect develo
 - [ ] homepage (index.html) and 404
   - [ ] Check each links in the page,
         each should bring to an intended location, no deadlink
+- [ ] Make default version to the latest version
+  - [ ] Redirect https://w3id.org/dpv/ to the latest version
+  - [ ] Update `master` branch with content from `dev` branch
