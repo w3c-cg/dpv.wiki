@@ -91,6 +91,10 @@ This section lists publications that describe use of DPV in specific application
 
 * [http://amsdottorato.unibo.it/10662/ Zichichi, M., 2023. Decentralized systems for the protection and portability of personal data.] -- The author uses DPV with the Media Contract Ontology (MCO) to represent access control policies used in DLTs and smart contracts.
 
+* [https://mugdhak30.github.io/assets/Preprints/ASEJ_AssessorView.pdf Mugdha Khedkar, Michael Schlichtig, Nihad Atakishiyev, Eric Bodden, 2026. Between Law and Code: Challenges and Opportunities for Automating Privacy Assessments, in Automated Software Engineering Journal.] -- The authors describe a study on DPIAs and their Assessor View tool, in which DPV is used to support the visualization of the privacy aspect of Android apps.
+
+* [https://mugdhak30.github.io/assets/Preprints/RoPA_SANER2026.pdf Mugdha Khedkar, Michael Schlichtig, Eric Bodden, 2026. Source Code-Driven GDPR Documentation: Supporting RoPA with Assessor View, in IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER).] -- The authors describe a RoPA generation approach based on their Assessor View tool, in which DPV is used to support the visualization of the privacy aspect of Android apps.
+
 = Use of DPV in Industry/Commercial settings =
 
 * [https://signatu.com/ Signatu] - uses DPV to represent information in its SaaS platform for GDPR compliance and Data Governance
