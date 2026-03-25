@@ -33,3 +33,6 @@ This page acts as a guide for maintainers and provides a space to collect develo
 - [ ] Make default version to the latest version
   - [ ] Redirect https://w3id.org/dpv/ to the latest version
   - [ ] Update `master` branch with content from `dev` branch
+- [ ] Make previous version "outdated"
+  - [ ] Put "This version is outdated, see latest published version."
+        footer to previous version
