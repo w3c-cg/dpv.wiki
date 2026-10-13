@@ -95,6 +95,10 @@ This section lists publications that describe use of DPV in specific application
 
 * [https://mugdhak30.github.io/assets/Preprints/RoPA_SANER2026.pdf Mugdha Khedkar, Michael Schlichtig, Eric Bodden, 2026. Source Code-Driven GDPR Documentation: Supporting RoPA with Assessor View, in IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER).] -- The authors describe a RoPA generation approach based on their Assessor View tool, in which DPV is used to support the visualization of the privacy aspect of Android apps.
 
+* [https://doi.org/10.19153/cleiej.28.5.4 Gabriela Suntaxi, Kelvin Ojeda, Francisco Rodrıguez,Pablo del Hierro, Jorge Mino, Denys A. Flores, 2025. OntoPriv: Towards Designing a DPV-based Legal Ontology for Knowledge Retrieval and Compliance in Privacy Legislation, in CLEI Electronic Journal Volume 28, Issue 5] -- The authors present a legal ontology, aligned with DPV, to support compliance with Ecuador's Organic Law and Personal Data Protection (LOPDP).
+
+* [https://doi.org/10.1109/ICEDEG70169.2026.11695466 Jorge Mino-Ayala, Denys A. Flores, Gabriela Suntaxi, Pablo del Hierro, 2026. Towards Real-Time Anonymization of Unstructured Data with Deep Learning: A Privacy-Preserving Framework Prototype, in 2026 Twelfth International Conference on eDemocracy & eGovernment (ICEDEG)] -- The authors propose a Privacy-By-Design framework for real-time anonymization of unstructured data. The framework uses DPV to enrich information semantically in order to enable regulatory reasoning.
+
 = Use of DPV in Industry/Commercial settings =
 
 * [https://signatu.com/ Signatu] - uses DPV to represent information in its SaaS platform for GDPR compliance and Data Governance
@@ -134,6 +138,8 @@ This section lists publications that describe use of DPV in specific application
 * [https://ebooks.iospress.nl/volumearticle/65578 Pandit, H.J., Ryan, P., Krog, G.P., Crane, M. and Brennan, R., 2023. Towards a Semantic Specification for GDPR Data Breach Reporting. In ''Legal Knowledge and Information Systems'' (pp. 131-136). IOS Press.] -- The authors extend DPV by introducing new concepts required for data breach relevant information.
 
 * [https://ebooks.iospress.nl/volumearticle/58545 Hickey, D. and Brennan, R., 2021. A GDPR International Transfer Compliance Framework Based on an Extended Data Privacy Vocabulary (DPV). In ''Legal Knowledge and Information Systems'' (pp. 161-170). IOS Press.] -- The authors describe a tool that uses an extended version of DPV to audit and monitor GDPR compliance of international transfers of personal data.
+
+* [https://doi.org/10.3233/SHTI261013 Julian Flake, Christian Henke, Alessandra S. Kuntz, Matthias Löbe, Harshvardhan J. Pandit, Christian Draeger, 2026. Extending the W3C Data Privacy Vocabulary to Cover the German Health Data Use Act - Lessons Learned] -- The authors extend DPV to express concepts relevant in the context of a German national-level law about the use of health data.
 
 = Evaluation/Comparison of DPV =
 * [https://doi.org/10.1007/978-3-030-64452-9_34 Thalhath N., Nagamori M., Sakaguchi T. (2020) MetaProfiles - A Mechanism to Express Metadata Schema, Privacy, Rights and Provenance for Data Interoperability. In: ''Ishita E., Pang N.L.S., Zhou L. (eds) Digital Libraries at Times of Massive Societal Transition. ICADL 2020. Lecture Notes in Computer Science'', vol 12504. Springer, Cham.]
