@@ -106,8 +106,8 @@ This section lists publications that describe use of DPV in specific application
 * DPV is being used by TRAPEZE H2020 Project which contains Industry partners: TENFORCE (BE), Deutsche Telekom (DE), CaixaBank (ES), Unabhängiges Landeszentrum für Datenschutz, Schleswig-Hostein (DE), Kaspersky Lab Italia (IT)
 * DPV is being used by SmashHit H2020 Project which contains Industry partners: The Open Group Limited (United Kingdom), Volkswagen Aktiengesellschaft (Germany), Lexisnexis Risk Solutions (europe)ltd (Ireland), Forum Virium Helsinki Oy (Finland), Infotripla Oy (Finland), Atos Spain Sa (Spain), Atos It Solutions And Services Iberia Sl (Spain)
 * The "Understanding MyData Operators" report by MyData references DPV amongst "Technologies, specifications and standards commonly in use" ref. https://mydata.org/wp-content/uploads/2022/07/Understanding-MyData-Operators-2022-1.pdf
-* [Bigspark](https://bigspark.ai/) developed [PRISM](https://w3id.org/prism), an EU AI Act Compliance Record-Keeping Ontology, extending DPV and its AI Act extension
-* [Eticas.ai](https://www.eticas.ai/): [use DPV and DPV AI extension](https://taxonomy.eticas.ai/dist/taxonomy.ttl) in their [Eticas AI Risk Taxonomy](https://taxonomy.eticas.ai/risk/), across their audit methodologies, assessment frameworks, and reporting outputs ([see paper draft for details](https://arxiv.org/abs/2607.02201)).
+* [https://bigspark.ai/ Bigspark] developed [https://w3id.org/prism PRISM], an EU AI Act Compliance Record-Keeping Ontology, extending DPV and its AI Act extension
+* [https://www.eticas.ai/ Eticas.ai]: They [https://taxonomy.eticas.ai/dist/taxonomy.ttl use DPV and DPV AI extension] in their [https://taxonomy.eticas.ai/risk/ Eticas AI Risk Taxonomy], across their audit methodologies, assessment frameworks, and reporting outputs ([see paper draft for details https://arxiv.org/abs/2607.02201]).
 
 = Use in Projects containing Industry/Commercial Partners =
 
